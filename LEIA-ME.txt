@@ -1,0 +1,35 @@
+ULTOR — VITRINE + PAINEL (versão pronta para publicar)
+
+ESTRUTURA
+- index.html        Vitrine pública
+- data.js           Conteúdo da vitrine (gerado pelo painel)
+- robots.txt        Impede o Google de indexar /admin/
+- admin/index.html  Painel administrativo (recomendado: NÃO publicar)
+
+ANTES DE PUBLICAR — preencha no painel (Vitrine > Dados da marca) e exporte o data.js:
+1. WhatsApp real (só números, com 55 + DDD). Ex.: 5547991234567
+2. E-mail real de contato
+3. Razão social, CNPJ e endereço (obrigatórios para quem vende online)
+4. Link do formulário (opcional): crie um formulário grátis em formspree.io,
+   copie o endereço (https://formspree.io/f/xxxx) e cole aqui.
+   Sem esse link, o formulário de contato envia a mensagem pelo WhatsApp.
+5. Troque as fotos de exemplo (Unsplash) por fotos reais dos seus trabalhos.
+6. Em "Clientes", use apenas marcas que autorizaram a divulgação.
+
+COMO FUNCIONA
+- Loja: o cliente monta o carrinho, escolhe Pix/cartão/boleto e o pedido
+  completo (itens, total, desconto Pix) abre no WhatsApp da ULTOR.
+  Vocês respondem com o link de pagamento (Mercado Pago, PagSeguro, etc.).
+- Contato: envia para o Formspree (se configurado) ou abre o WhatsApp.
+- Política de Privacidade (LGPD): em /#privacidade, linkada no rodapé e no formulário.
+
+PAINEL
+- Os dados do painel ficam SÓ no navegador onde ele é usado. Faça backup
+  (Backup > Baixar backup completo) com frequência.
+- Para atualizar o site: Backup > "Baixar data.js" e substitua o data.js na hospedagem.
+- A senha (ultor2026) não é segura: qualquer um pode lê-la no código.
+  Use o painel no seu computador (VS Code + Live Server) e publique só
+  index.html, data.js e robots.txt. Se publicar a pasta admin, proteja-a
+  com senha pela hospedagem.
+
+PUBLICAR (grátis): app.netlify.com/drop → arraste a pasta → conecte o domínio.
